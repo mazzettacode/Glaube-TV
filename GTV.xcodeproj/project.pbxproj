@@ -13,6 +13,25 @@
 		5B625C572F50D14200DB8ADE /* MusicViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B625C562F50D14200DB8ADE /* MusicViewController.swift */; };
 		5B625C5A2F50D1BF00DB8ADE /* MusicDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B625C592F50D1BF00DB8ADE /* MusicDetailViewController.swift */; };
 		5B625C8B2F535A8700DB8ADE /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B625C8A2F535A8700DB8ADE /* AudioManager.swift */; };
+		5B625C9F2F5DE57A00DB8ADE /* 15_Suche zuerst das Reich Gottes.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C8C2F5DE56500DB8ADE /* 15_Suche zuerst das Reich Gottes.mp3 */; };
+		5B625CA02F5DE57A00DB8ADE /* 9_Haus des Töpfers.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C8D2F5DE56600DB8ADE /* 9_Haus des Töpfers.mp3 */; };
+		5B625CA12F5DE57A00DB8ADE /* 7_Nah bei Dir.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C8E2F5DE56700DB8ADE /* 7_Nah bei Dir.mp3 */; };
+		5B625CA22F5DE57A00DB8ADE /* 6_Im Geist, in der Wahrheit.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C8F2F5DE56900DB8ADE /* 6_Im Geist, in der Wahrheit.mp3 */; };
+		5B625CA32F5DE57A00DB8ADE /* 17_Weil Jesus lebt.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C902F5DE56A00DB8ADE /* 17_Weil Jesus lebt.mp3 */; };
+		5B625CA42F5DE57A00DB8ADE /* 8_Der Name.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C912F5DE56B00DB8ADE /* 8_Der Name.mp3 */; };
+		5B625CA52F5DE57A00DB8ADE /* 14_Psalm 121 - Hüter Israels.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C922F5DE56C00DB8ADE /* 14_Psalm 121 - Hüter Israels.mp3 */; };
+		5B625CA62F5DE57A00DB8ADE /* 18_Wertvoller Name.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C932F5DE56D00DB8ADE /* 18_Wertvoller Name.mp3 */; };
+		5B625CA72F5DE57A00DB8ADE /* 4_Erneuere mich.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C942F5DE56E00DB8ADE /* 4_Erneuere mich.mp3 */; };
+		5B625CA82F5DE57A00DB8ADE /* 3_Kristallene Wasser.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C952F5DE56F00DB8ADE /* 3_Kristallene Wasser.mp3 */; };
+		5B625CA92F5DE57A00DB8ADE /* 13_Nimm das Mahl .mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C962F5DE57100DB8ADE /* 13_Nimm das Mahl .mp3 */; };
+		5B625CAA2F5DE57A00DB8ADE /* 16_War mein Herr schon da .mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C972F5DE57200DB8ADE /* 16_War mein Herr schon da .mp3 */; };
+		5B625CAB2F5DE57A00DB8ADE /* 19_Wie Große bist Du.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C982F5DE57300DB8ADE /* 19_Wie Große bist Du.mp3 */; };
+		5B625CAC2F5DE57A00DB8ADE /* 12_Psalm 23.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C992F5DE57400DB8ADE /* 12_Psalm 23.mp3 */; };
+		5B625CAD2F5DE57A00DB8ADE /* 10_Heiligster.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C9A2F5DE57500DB8ADE /* 10_Heiligster.mp3 */; };
+		5B625CAE2F5DE57A00DB8ADE /* 5_Christus lebt in mir.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C9B2F5DE57700DB8ADE /* 5_Christus lebt in mir.mp3 */; };
+		5B625CAF2F5DE57A00DB8ADE /* 1_Zwischen Olivenbäume und Stille.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C9C2F5DE57800DB8ADE /* 1_Zwischen Olivenbäume und Stille.mp3 */; };
+		5B625CB02F5DE57A00DB8ADE /* 11_Nichts mehr.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C9D2F5DE57900DB8ADE /* 11_Nichts mehr.mp3 */; };
+		5B625CB12F5DE57A00DB8ADE /* 2_Höre mein Gebet.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 5B625C9E2F5DE57A00DB8ADE /* 2_Höre mein Gebet.mp3 */; };
 		5B75B14D2F070EE800491CCC /* Biblia ACF.json in Resources */ = {isa = PBXBuildFile; fileRef = 5B75B14A2F070EE800491CCC /* Biblia ACF.json */; };
 		5B75B14E2F070EE800491CCC /* Biblia KJV.json in Resources */ = {isa = PBXBuildFile; fileRef = 5B75B14B2F070EE800491CCC /* Biblia KJV.json */; };
 		5B75B1512F093CC800491CCC /* BibleChapterCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B75B1502F093CC800491CCC /* BibleChapterCell.swift */; };
@@ -47,6 +66,25 @@
 		5B625C562F50D14200DB8ADE /* MusicViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicViewController.swift; sourceTree = "<group>"; };
 		5B625C592F50D1BF00DB8ADE /* MusicDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicDetailViewController.swift; sourceTree = "<group>"; };
 		5B625C8A2F535A8700DB8ADE /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		5B625C8C2F5DE56500DB8ADE /* 15_Suche zuerst das Reich Gottes.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "15_Suche zuerst das Reich Gottes.mp3"; sourceTree = "<group>"; };
+		5B625C8D2F5DE56600DB8ADE /* 9_Haus des Töpfers.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "9_Haus des Töpfers.mp3"; sourceTree = "<group>"; };
+		5B625C8E2F5DE56700DB8ADE /* 7_Nah bei Dir.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "7_Nah bei Dir.mp3"; sourceTree = "<group>"; };
+		5B625C8F2F5DE56900DB8ADE /* 6_Im Geist, in der Wahrheit.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "6_Im Geist, in der Wahrheit.mp3"; sourceTree = "<group>"; };
+		5B625C902F5DE56A00DB8ADE /* 17_Weil Jesus lebt.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "17_Weil Jesus lebt.mp3"; sourceTree = "<group>"; };
+		5B625C912F5DE56B00DB8ADE /* 8_Der Name.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "8_Der Name.mp3"; sourceTree = "<group>"; };
+		5B625C922F5DE56C00DB8ADE /* 14_Psalm 121 - Hüter Israels.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "14_Psalm 121 - Hüter Israels.mp3"; sourceTree = "<group>"; };
+		5B625C932F5DE56D00DB8ADE /* 18_Wertvoller Name.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "18_Wertvoller Name.mp3"; sourceTree = "<group>"; };
+		5B625C942F5DE56E00DB8ADE /* 4_Erneuere mich.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "4_Erneuere mich.mp3"; sourceTree = "<group>"; };
+		5B625C952F5DE56F00DB8ADE /* 3_Kristallene Wasser.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "3_Kristallene Wasser.mp3"; sourceTree = "<group>"; };
+		5B625C962F5DE57100DB8ADE /* 13_Nimm das Mahl .mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "13_Nimm das Mahl .mp3"; sourceTree = "<group>"; };
+		5B625C972F5DE57200DB8ADE /* 16_War mein Herr schon da .mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "16_War mein Herr schon da .mp3"; sourceTree = "<group>"; };
+		5B625C982F5DE57300DB8ADE /* 19_Wie Große bist Du.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "19_Wie Große bist Du.mp3"; sourceTree = "<group>"; };
+		5B625C992F5DE57400DB8ADE /* 12_Psalm 23.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "12_Psalm 23.mp3"; sourceTree = "<group>"; };
+		5B625C9A2F5DE57500DB8ADE /* 10_Heiligster.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = 10_Heiligster.mp3; sourceTree = "<group>"; };
+		5B625C9B2F5DE57700DB8ADE /* 5_Christus lebt in mir.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "5_Christus lebt in mir.mp3"; sourceTree = "<group>"; };
+		5B625C9C2F5DE57800DB8ADE /* 1_Zwischen Olivenbäume und Stille.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "1_Zwischen Olivenbäume und Stille.mp3"; sourceTree = "<group>"; };
+		5B625C9D2F5DE57900DB8ADE /* 11_Nichts mehr.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "11_Nichts mehr.mp3"; sourceTree = "<group>"; };
+		5B625C9E2F5DE57A00DB8ADE /* 2_Höre mein Gebet.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "2_Höre mein Gebet.mp3"; sourceTree = "<group>"; };
 		5B75B14A2F070EE800491CCC /* Biblia ACF.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = "Biblia ACF.json"; sourceTree = "<group>"; };
 		5B75B14B2F070EE800491CCC /* Biblia KJV.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = "Biblia KJV.json"; sourceTree = "<group>"; };
 		5B75B1502F093CC800491CCC /* BibleChapterCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleChapterCell.swift; sourceTree = "<group>"; };
@@ -194,6 +232,25 @@
 				5B75B14B2F070EE800491CCC /* Biblia KJV.json */,
 				5B446E392F0D27B600A898C7 /* Biblia RV.json */,
 				5B446E3B2F10525000A898C7 /* Biblia RST.json */,
+				5B625C9C2F5DE57800DB8ADE /* 1_Zwischen Olivenbäume und Stille.mp3 */,
+				5B625C9E2F5DE57A00DB8ADE /* 2_Höre mein Gebet.mp3 */,
+				5B625C952F5DE56F00DB8ADE /* 3_Kristallene Wasser.mp3 */,
+				5B625C942F5DE56E00DB8ADE /* 4_Erneuere mich.mp3 */,
+				5B625C9B2F5DE57700DB8ADE /* 5_Christus lebt in mir.mp3 */,
+				5B625C8F2F5DE56900DB8ADE /* 6_Im Geist, in der Wahrheit.mp3 */,
+				5B625C8E2F5DE56700DB8ADE /* 7_Nah bei Dir.mp3 */,
+				5B625C912F5DE56B00DB8ADE /* 8_Der Name.mp3 */,
+				5B625C8D2F5DE56600DB8ADE /* 9_Haus des Töpfers.mp3 */,
+				5B625C9A2F5DE57500DB8ADE /* 10_Heiligster.mp3 */,
+				5B625C9D2F5DE57900DB8ADE /* 11_Nichts mehr.mp3 */,
+				5B625C992F5DE57400DB8ADE /* 12_Psalm 23.mp3 */,
+				5B625C962F5DE57100DB8ADE /* 13_Nimm das Mahl .mp3 */,
+				5B625C922F5DE56C00DB8ADE /* 14_Psalm 121 - Hüter Israels.mp3 */,
+				5B625C8C2F5DE56500DB8ADE /* 15_Suche zuerst das Reich Gottes.mp3 */,
+				5B625C972F5DE57200DB8ADE /* 16_War mein Herr schon da .mp3 */,
+				5B625C902F5DE56A00DB8ADE /* 17_Weil Jesus lebt.mp3 */,
+				5B625C932F5DE56D00DB8ADE /* 18_Wertvoller Name.mp3 */,
+				5B625C982F5DE57300DB8ADE /* 19_Wie Große bist Du.mp3 */,
 			);
 			path = GTV;
 			sourceTree = "<group>";
@@ -256,15 +313,34 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5B625CA02F5DE57A00DB8ADE /* 9_Haus des Töpfers.mp3 in Resources */,
 				5B75B14D2F070EE800491CCC /* Biblia ACF.json in Resources */,
 				5B446E3A2F0D27B600A898C7 /* Biblia RV.json in Resources */,
+				5B625CA22F5DE57A00DB8ADE /* 6_Im Geist, in der Wahrheit.mp3 in Resources */,
+				5B625CA12F5DE57A00DB8ADE /* 7_Nah bei Dir.mp3 in Resources */,
+				5B625CB02F5DE57A00DB8ADE /* 11_Nichts mehr.mp3 in Resources */,
+				5B625CA92F5DE57A00DB8ADE /* 13_Nimm das Mahl .mp3 in Resources */,
 				5B446E3C2F10525000A898C7 /* Biblia RST.json in Resources */,
 				73C51A7E2E6C9F9000358010 /* songs.json in Resources */,
+				5B625CA62F5DE57A00DB8ADE /* 18_Wertvoller Name.mp3 in Resources */,
+				5B625CA32F5DE57A00DB8ADE /* 17_Weil Jesus lebt.mp3 in Resources */,
+				5B625CAA2F5DE57A00DB8ADE /* 16_War mein Herr schon da .mp3 in Resources */,
 				5B75B14E2F070EE800491CCC /* Biblia KJV.json in Resources */,
+				5B625CA82F5DE57A00DB8ADE /* 3_Kristallene Wasser.mp3 in Resources */,
 				5BD355E42EA0363B0089573B /* de_schlachter.json in Resources */,
+				5B625CAE2F5DE57A00DB8ADE /* 5_Christus lebt in mir.mp3 in Resources */,
 				73C51A582E60C27E00358010 /* LaunchScreen.storyboard in Resources */,
+				5B625CA42F5DE57A00DB8ADE /* 8_Der Name.mp3 in Resources */,
+				5B625CAC2F5DE57A00DB8ADE /* 12_Psalm 23.mp3 in Resources */,
+				5B625CA52F5DE57A00DB8ADE /* 14_Psalm 121 - Hüter Israels.mp3 in Resources */,
+				5B625CA72F5DE57A00DB8ADE /* 4_Erneuere mich.mp3 in Resources */,
+				5B625CAF2F5DE57A00DB8ADE /* 1_Zwischen Olivenbäume und Stille.mp3 in Resources */,
+				5B625C9F2F5DE57A00DB8ADE /* 15_Suche zuerst das Reich Gottes.mp3 in Resources */,
+				5B625CB12F5DE57A00DB8ADE /* 2_Höre mein Gebet.mp3 in Resources */,
 				73C51A552E60C27E00358010 /* Assets.xcassets in Resources */,
 				73C51A502E60C27C00358010 /* Main.storyboard in Resources */,
+				5B625CAB2F5DE57A00DB8ADE /* 19_Wie Große bist Du.mp3 in Resources */,
+				5B625CAD2F5DE57A00DB8ADE /* 10_Heiligster.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
